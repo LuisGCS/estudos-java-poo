@@ -19,7 +19,7 @@ public class ExercicioCompraParcelada {
         System.out.printf("Valor: %.2f%n", preco);
         System.out.println("Quantidade de parcelas: " + quantidadeParcelas);
         System.out.printf("Juros: R$ %.2f%n", jurosSimples);
-        System.out.printf("Quantidade de juros: %.2f%%%n" + jurosAoMes);
+        System.out.printf("Quantidade de juros: %.2f%%%n", jurosAoMes);
         System.out.printf("Valor Total com Juros: %.2f%n", valorTotal);
         System.out.printf("Valor Parcelado: %.2f%n", valorParcela);
 
